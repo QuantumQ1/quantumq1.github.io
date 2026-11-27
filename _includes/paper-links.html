@@ -1,0 +1,6 @@
+<div class="paper-links">
+  <a href="https://arxiv.org/abs/{{ include.paper.arxiv }}" aria-label="arXiv: {{ include.paper.title | escape }}">arXiv{% if include.show_id %}:{{ include.paper.arxiv }}{% endif %}</a>
+  {% if include.paper.journal_url %}
+  <a href="{{ include.paper.journal_url }}" aria-label="{% if page.lang == 'zh' %}期刊{% else %}Journal{% endif %}: {{ include.paper.title | escape }}">{% if page.lang == 'zh' %}期刊{% else %}Journal{% endif %}</a>
+  {% endif %}
+</div>

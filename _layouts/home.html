@@ -1,0 +1,114 @@
+---
+layout: default
+---
+{% assign lang = page.lang %}
+{% assign prefix = '' %}
+{% if lang == 'zh' %}{% assign prefix = '/cn' %}{% endif %}
+{% assign research_url = prefix | append: '/research/' | relative_url %}
+{% assign publications_url = prefix | append: '/publications/' | relative_url %}
+{% assign opportunities_url = prefix | append: '/opportunities/' | relative_url %}
+{% assign recent_articles_url = publications_url | append: '#recent-articles' %}
+{% assign featured = site.data.publications | where_exp: 'paper', 'paper.featured != nil' | sort: 'featured' %}
+{% assign figure_paper = site.data.publications | where: 'arxiv', '2408.11891' | first %}
+{% assign arxiv_articles = site.data.publications | where_exp: 'paper', 'paper.arxiv_date != nil' | where_exp: 'paper', 'paper.arxiv_date >= site.recent_articles_since' | sort: 'arxiv_date' | reverse %}
+{% assign arxiv_months = arxiv_articles | group_by_exp: 'paper', 'paper.arxiv_date | slice: 0, 7' | slice: 0, 4 %}
+{% assign journal_updates = site.data.publications | where_exp: 'paper', 'paper.published_on != nil' | sort: 'published_on' | reverse | slice: 0, 3 %}
+{% assign journal_months = journal_updates | group_by_exp: 'paper', 'paper.published_on | slice: 0, 7' %}
+{% assign journal_month_names = journal_months | map: 'name' %}
+{% assign news_months = arxiv_months | map: 'name' | concat: journal_month_names | uniq | sort | reverse %}
+
+<section class="hero" aria-labelledby="home-title">
+  <div class="hero-copy">
+    <p class="eyebrow">{% if lang == 'zh' %}西湖大学理学院 · 理论物理{% else %}Theoretical Physics · Westlake University{% endif %}</p>
+    <h1 id="home-title">{% if lang == 'zh' %}量子场与弦论研究组{% else %}Quantum Fields<br> and Strings Group{% endif %}</h1>
+    <p class="lead">{{ page.intro }}</p>
+    <div class="actions">
+      <a class="button primary" href="{{ research_url }}">{% if lang == 'zh' %}研究方向{% else %}Explore our research{% endif %}</a>
+      <a class="button secondary" href="{{ opportunities_url }}">{% if lang == 'zh' %}加入我们{% else %}Join us{% endif %}</a>
+    </div>
+  </div>
+  <figure class="research-figure">
+    <div class="figure-plate">
+      <img src="{{ '/assets/img/surface-kinematics.png' | relative_url }}" width="1654" height="709" alt="{{ page.figure_alt | escape }}">
+      <div class="figure-labels" aria-hidden="true">
+        <span>{% if lang == 'zh' %}树级{% else %}Tree level{% endif %}</span>
+        <span>{% if lang == 'zh' %}一圈{% else %}One loop{% endif %}</span>
+      </div>
+    </div>
+    <figcaption>
+      <span class="figure-caption">{{ page.figure_caption }}</span>
+      <span class="figure-credit"><a href="{{ figure_paper.journal_url }}" title="{{ figure_paper.title | escape }}">N. Arkani-Hamed et al., {{ figure_paper.citation }}</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>
+    </figcaption>
+  </figure>
+</section>
+
+<section class="home-section" aria-labelledby="selected-publications">
+  <div class="section-heading">
+    <h2 id="selected-publications">{% if lang == 'zh' %}代表论文{% else %}Selected publications{% endif %}</h2>
+    <a href="{{ publications_url }}">{% if lang == 'zh' %}查看全部论文{% else %}All publications{% endif %}</a>
+  </div>
+  <div class="feature-grid">
+    {% for paper in featured %}
+    <article class="featured-paper">
+      <p class="paper-citation">{{ paper.citation }}</p>
+      <h3 lang="en"><a href="{{ publications_url }}#arxiv-{{ paper.arxiv }}">{{ paper.title | escape }}</a></h3>
+      <p>{{ paper.summary[lang] }}</p>
+      {% include paper-links.html paper=paper %}
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="home-section" aria-labelledby="research-areas">
+  <div class="section-heading">
+    <h2 id="research-areas">{% if lang == 'zh' %}研究方向{% else %}Research areas{% endif %}</h2>
+    <a href="{{ research_url }}">{% if lang == 'zh' %}详细介绍{% else %}Research overview{% endif %}</a>
+  </div>
+  <div class="topic-grid">
+    {% for topic in page.topics %}
+    <article class="topic">
+      <h3>{{ topic.title }}</h3>
+      <p>{{ topic.question }}</p>
+      <a href="{{ publications_url }}#arxiv-{{ topic.paper }}">{% if lang == 'zh' %}相关论文{% else %}Related paper{% endif %}</a>
+    </article>
+    {% endfor %}
+  </div>
+  <a class="reading-link" href="{{ research_url }}#getting-started">{% if lang == 'zh' %}散射振幅入门与阅读{% else %}Getting started with scattering amplitudes{% endif %}</a>
+</section>
+
+{% if news_months.size > 0 %}
+<section class="home-section" aria-labelledby="group-updates">
+  <div class="section-heading">
+    <h2 id="group-updates">{% if lang == 'zh' %}组内动态{% else %}News{% endif %}</h2>
+    <a href="{{ recent_articles_url }}">{% if lang == 'zh' %}近期论文{% else %}Recent papers{% endif %}</a>
+  </div>
+  {% for month in news_months %}
+    {% assign month_date = month | append: '-01' %}
+    {% assign arxiv_group = arxiv_months | where: 'name', month | first %}
+    {% assign journal_group = journal_months | where: 'name', month | first %}
+    <div class="news-month" id="news-{{ month }}">
+      <h3><time datetime="{{ month }}">{% if lang == 'zh' %}{{ month_date | date: '%Y 年 %-m 月' }}{% else %}{{ month_date | date: '%B %Y' }}{% endif %}</time></h3>
+      <ul class="news-entries">
+        {% for paper in arxiv_group.items %}
+        <li class="news-entry">
+          <time class="paper-date" datetime="{{ paper.arxiv_date }}">{{ paper.arxiv_date }}</time>
+          <div>
+            <a href="https://arxiv.org/abs/{{ paper.arxiv }}" lang="en">{{ paper.title | escape }}</a>
+            <p class="paper-citation">arXiv:{{ paper.arxiv }}</p>
+          </div>
+        </li>
+        {% endfor %}
+        {% for paper in journal_group.items %}
+        <li class="news-entry">
+          <time class="paper-date" datetime="{{ paper.published_on }}">{{ paper.published_on }}</time>
+          <div>
+            <a href="{{ publications_url }}#arxiv-{{ paper.arxiv }}" lang="en">{{ paper.title | escape }}</a>
+            <p class="paper-citation">{{ paper.citation }}</p>
+          </div>
+        </li>
+        {% endfor %}
+      </ul>
+    </div>
+  {% endfor %}
+</section>
+{% endif %}

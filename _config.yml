@@ -12,6 +12,8 @@ author:
   name: "Qu Cao"
   email: "caoqu@westlake.edu.cn"
 
+recent_articles_since: "2026-01-01"
+
 # mathjax
 kramdown:
   math_engine: mathjax

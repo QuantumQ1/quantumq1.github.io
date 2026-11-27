@@ -1,0 +1,39 @@
+---
+layout: default
+---
+{% assign lang = page.lang %}
+<header class="page-heading members-heading">
+  <h1>{{ page.title }}</h1>
+</header>
+
+<div class="member-directory">
+  {% for group in site.data.members %}
+    {% assign heading = group.heading[lang] %}
+    {% assign anchor = group.id %}
+    {% if lang == 'zh' %}{% assign anchor = heading %}{% endif %}
+    <section class="member-section" aria-labelledby="{{ anchor }}">
+      <h2 id="{{ anchor }}">{{ heading }}</h2>
+      <ul class="member-list" data-group="{{ group.id }}">
+        {% for member in group.people %}
+        <li class="member-entry">
+          {% if member.photo %}
+          <img class="member-photo" src="{{ '/assets/img/members/' | append: member.photo | relative_url }}" width="72" height="88" alt="" decoding="async">
+          {% endif %}
+          <div class="member-details">
+            <h3>{{ member.name[lang] | escape }}{% if lang == 'zh' %} <span class="member-name-en" lang="en">{{ member.name.en | escape }}</span>{% endif %}</h3>
+            {% if member.role[lang] %}<p class="member-meta">{{ member.role[lang] }}</p>{% endif %}
+            {% if member.office[lang] %}<p class="member-meta">{{ member.office[lang] }}</p>{% endif %}
+            {% if member.email or member.homepage or member.inspire %}
+            <div class="member-links">
+              {% if member.email %}<a href="mailto:{{ member.email }}">{{ member.email }}</a>{% endif %}
+              {% if member.homepage %}<a href="{{ member.homepage }}">{% if lang == 'zh' %}个人主页{% else %}Homepage{% endif %}</a>{% endif %}
+              {% if member.inspire %}<a href="{{ member.inspire }}">INSPIRE</a>{% endif %}
+            </div>
+            {% endif %}
+          </div>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+  {% endfor %}
+</div>

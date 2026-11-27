@@ -1,0 +1,13 @@
+{% assign arxiv_url = 'https://arxiv.org/abs/' | append: include.paper.arxiv %}
+{% assign paper_url = include.paper.journal_url | default: arxiv_url %}
+{% if include.arxiv_list %}{% assign paper_url = arxiv_url %}{% endif %}
+{% assign title_tag = include.title_tag | default: 'h3' %}
+<li class="publication-entry" id="{% if include.arxiv_list %}recent-{% endif %}arxiv-{{ include.paper.arxiv }}">
+  {% if include.arxiv_list %}
+  <time class="paper-date" datetime="{{ include.paper.arxiv_date }}">{{ include.paper.arxiv_date }}</time>
+  {% endif %}
+  <{{ title_tag }} class="publication-entry-title" lang="en"><a href="{{ paper_url }}">{{ include.paper.title | escape }}</a></{{ title_tag }}>
+  <p class="paper-authors" lang="en">{{ include.paper.authors }}</p>
+  {% if include.paper.citation %}<p class="paper-citation" lang="en">{{ include.paper.citation }}</p>{% endif %}
+  {% include paper-links.html paper=include.paper show_id=true %}
+</li>

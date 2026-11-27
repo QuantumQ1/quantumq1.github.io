@@ -1,0 +1,43 @@
+---
+layout: default
+---
+{% assign lang = page.lang %}
+{% assign recent = site.data.publications | where_exp: 'paper', 'paper.arxiv_date != nil' | where_exp: 'paper', 'paper.arxiv_date >= site.recent_articles_since' | sort: 'arxiv_date' | reverse %}
+{% assign published = site.data.publications | where_exp: 'paper', 'paper.journal_url != nil' %}
+{% assign years = published | group_by: 'year' | sort: 'name' | reverse %}
+
+<header class="page-heading">
+  <h1>{{ page.title }}</h1>
+  <p class="lead">{{ page.intro }}</p>
+</header>
+
+<div class="bibliography">
+  {% include year-navigation.html years=years show_recent=recent.size %}
+  <div class="publication-list">
+    {% if recent.size > 0 %}
+    <section class="publication-section" aria-labelledby="recent-articles">
+      <h2 id="recent-articles">{% if lang == 'zh' %}近期论文{% else %}Recent papers{% endif %}</h2>
+      <p class="publication-section-intro">{% if lang == 'zh' %}本课题组的近期文章，按 arXiv 首次提交日期从新到旧排列。{% else %}Recent papers from our group, ordered by their first arXiv submission date.{% endif %}</p>
+      <ul class="publication-entries">
+        {% for paper in recent %}
+        {% include publication-entry.html paper=paper arxiv_list=true %}
+        {% endfor %}
+      </ul>
+    </section>
+    {% endif %}
+
+    <section class="publication-section" aria-labelledby="published-articles">
+      <h2 id="published-articles">{% if lang == 'zh' %}已发表论文{% else %}Journal publications{% endif %}</h2>
+      {% for year in years %}
+      <section class="publication-year" aria-labelledby="year-{{ year.name }}">
+        <h3 id="year-{{ year.name }}">{{ year.name }}</h3>
+        <ul class="publication-entries">
+          {% for paper in year.items %}
+          {% include publication-entry.html paper=paper title_tag='h4' %}
+          {% endfor %}
+        </ul>
+      </section>
+      {% endfor %}
+    </section>
+  </div>
+</div>

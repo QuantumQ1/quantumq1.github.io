@@ -1,0 +1,104 @@
+- id: principal-investigator
+  heading:
+    en: Principal Investigator
+    zh: 课题组负责人
+  people:
+    - name:
+        en: Dr. Qu Cao
+        zh: 曹趣 博士
+      photo: PI.jpg
+      email: caoqu@westlake.edu.cn
+      homepage: https://en.westlake.edu.cn/faculty/qu-cao.html
+      inspire: https://inspirehep.net/authors/2000201
+      office:
+        en: Department of Physics, School of Science
+
+- id: postdoctoral-researchers
+  heading:
+    en: Postdoctoral Researchers
+    zh: 博士后研究人员
+  people:
+    - name:
+        en: Dr. Liang Zhang
+        zh: 张亮 博士
+      photo: liang-zhang.jpg
+      email: zhangliang@westlake.edu.cn
+      inspire: https://inspirehep.net/authors/2779922
+
+- id: research-assistants
+  heading:
+    en: Research Assistants
+    zh: 科研助理
+  people:
+    - name:
+        en: Yaoxian Yang
+        zh: 杨耀先
+    - name:
+        en: Li Xu
+        zh: 徐立
+    - name:
+        en: Xin Chen
+        zh: 陈鑫
+
+- id: administrative-assistants
+  heading:
+    en: Administrative Assistants
+    zh: 行政助理
+  people:
+    - name:
+        en: Yao Wang
+        zh: 王瑶
+      email: wangyao@westlake.edu.cn
+
+- id: visitors
+  heading:
+    en: Visitors
+    zh: 访问人员
+  people:
+    - name:
+        en: Dr. YuYu Mo
+        zh: 莫裕宇 博士
+      photo: yym.jpg
+      role:
+        en: Visiting postdoctoral researcher
+        zh: 访问人员（博士后阶段）
+      email: Y.Y.Mo@sms.ed.ac.uk
+      inspire: https://inspirehep.net/authors/2760719
+    - name:
+        en: Fan Zhu
+        zh: 朱凡
+      role:
+        en: Visiting PhD student
+        zh: 访问博士生
+      email: zhufan25@gscaep.ac.cn
+      inspire: https://inspirehep.net/authors/2779921
+    - name:
+        en: Dongyu Yang
+        zh: 杨东昱
+      role:
+        en: Visiting MSc student
+        zh: 访问硕士生
+    - name:
+        en: Zhenqi Han
+        zh: 韩振琦
+      role:
+        en: Visiting MSc student
+        zh: 访问硕士生
+    - name:
+        en: Jirong Jing
+        zh: 景继荣
+      role:
+        en: Visiting MSc student
+        zh: 访问硕士生
+    - name:
+        en: Qiupeng Li
+        zh: 李秋鹏
+      role:
+        en: Visiting MSc student
+        zh: 访问硕士生
+    - name:
+        en: Jiawei Heng
+        zh: 衡嘉伟
+      role:
+        en: Visiting MSc student
+        zh: 访问硕士生

@@ -63,7 +63,7 @@ en_url: /research/
 **推荐阅读**
 
 - N. Arkani-Hamed, Q. Cao, J. Dong, C. Figueiredo and S. He, *Hidden zeros for particle/string amplitudes and the unity of colored scalars*, JHEP 10, (2024) 231, [arXiv:2312.16282](https://arxiv.org/abs/2312.16282).
-- Q. Cao, J. Dong, S. He, C. Shi and F. Zhu, *A universal splitting of tree-level string and particle scattering amplitudes*, Phys. Lett. B 856, (2024) 138934, [arXiv:2403.08855](https://arxiv.org/abs/2403.08855).
+- Q. Cao, J. Dong, S. He and C. Shi, *A universal splitting of tree-level string and particle scattering amplitudes*, Phys. Lett. B 856, (2024) 138934, [arXiv:2403.08855](https://arxiv.org/abs/2403.08855).
 - Q. Cao, J. Dong, S. He and F. Zhu, *One-loop amplitudes in gauge theories*, Phys. Rev. D 111, (2025) 065015, [arXiv:2412.19629](https://arxiv.org/abs/2412.19629).
 
 ---
@@ -81,7 +81,7 @@ en_url: /research/
 **进一步阅读**
 
 - S. He and O. Schlotterer, *New Relations for Gauge-Theory and Gravity Amplitudes at Loop Level*, Phys. Rev. Lett. 118, 161601 (2017), [arXiv:1612.00417](https://arxiv.org/abs/1612.00417).
-- Q. Cao, S. He, Y. Zhang and F. Zhu, *Loop-Level Double Copy Relations from Forward Limits*, [arXiv:2509.025129](https://arxiv.org/abs/2509.025129).
+- Q. Cao, S. He, Y. Zhang and F. Zhu, *Loop-Level Double Copy Relations from Forward Limits*, [arXiv:2509.25129](https://arxiv.org/abs/2509.25129).
 
 ---
 
@@ -99,7 +99,7 @@ en_url: /research/
 
 - C.R. Mafra and O. Schlotterer, *Tree-level amplitudes from the pure spinor superstring*, Phys.Rept. 1020 (2023) 1-162, [arXiv:2210.14241](https://arxiv.org/abs/2210.14241).
 - S. Mizera, *Aspects of Scattering Amplitudes and Moduli Space Localization*, Springer Theses, [arXiv:1906.02099](https://arxiv.org/abs/1906.02099).
-- Q. Cao, *Form Factors from String Amplitudes*, Phys.Rev.Lett. 135, (2025) 021603, [arXiv:2504.15602](https://arxiv.org/abs/2504.15602).
+- Q. Cao, *Form Factors from String Amplitudes*, Phys.Rev.Lett. 135, (2025) 021603, [arXiv:2504.15702](https://arxiv.org/abs/2504.15702).
 
 ---
 
@@ -148,6 +148,22 @@ en_url: /research/
 - Z. Huang and Y. Tang, *Spinning Mellin amplitudes*, [arXiv:2510.07388](https://arxiv.org/abs/2510.07388).
 - J. Mei and Y. Mo, *From on-shell amplitude in AdS to cosmological correlators: gluons and gravitons*, [arXiv:2410.04875](https://arxiv.org/abs/2410.04875).
 - D. Baumann, C. D. Pueyo, A. Joyce, H. Lee and G. L. Pimentel, *The Cosmological Bootstrap: Spinning Correlators from Symmetries and Factorization*, SciPost Phys. 11 (2021) 071, [arXiv:2005.04234](https://arxiv.org/abs/2005.04234).
+
+---
+
+## 入门与阅读
+{: #getting-started }
+
+### 为什么要研究散射振幅？
+
+1. **散射振幅是量子场论中的导出对象，也是理论与实验之间的重要桥梁。**
+实验上人们关心可观测量，而理论上我们通常先计算可由现有方法处理的对象。散射振幅正好连接两者：它可以在理论中计算，并在取模平方、求和量子数、积分相空间等处理之后，给出微分截面、衰变率等可观测量的理论预言。
+
+2. **散射振幅体现了量子场论的基本原则，也帮助我们探索 QFT 的核心结构。**
+传统方法通常从拉氏量出发，经过正则量子化或路径积分量子化，再用费曼图做微扰计算。但随着外粒子数增多，费曼图数量迅速增长，计算会变得非常复杂。因此，人们发展了直接利用幺正性、局域性等基本原则来计算振幅的方法，这是过去二十年散射振幅研究的重要进展之一。
+
+3. **散射振幅背后有丰富而令人惊讶的数学结构。**
+这个看似狭窄的 QFT 子方向，实际上与复分析中的留数定理、拓扑中的交数、Hopf 代数、计算代数几何、正几何等广泛数学结构相连。振幅研究推动了相关数学的发展，而数学也越来越深入地参与到振幅理论中。
 
 ---
 

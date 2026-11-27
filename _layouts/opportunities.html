@@ -1,0 +1,53 @@
+---
+layout: default
+---
+{% assign lang = page.lang %}
+{% assign postdoc = site.data.opportunities.postdoc %}
+
+<header class="page-heading">
+  <h1>{{ page.title }}</h1>
+  <p class="lead">{{ page.intro }}</p>
+</header>
+
+<div class="opportunities-layout">
+  <div class="opportunities-list">
+    <section class="opportunity" aria-labelledby="postdocs">
+      <h2 id="postdocs">{{ page.postdoc_title }}</h2>
+      <div class="vacancy" data-status="{{ postdoc.status }}">
+        {% if postdoc.status == 'open' %}
+        <span class="status">{% if lang == 'zh' %}开放申请{% else %}Applications open{% endif %}</span>
+        <p>{% if lang == 'zh' %}申请截止日期{% else %}Application deadline{% endif %} <time datetime="{{ postdoc.deadline }}">{{ postdoc.deadline }}</time></p>
+        <a href="{{ postdoc.url }}">{% if lang == 'zh' %}查看申请方式{% else %}View application details{% endif %}</a>
+        {% else %}
+        <span class="status">{% if lang == 'zh' %}已截止{% else %}Closed{% endif %}</span>
+        <p>{% if lang == 'zh' %}上一轮申请截止日期{% else %}Previous application deadline{% endif %} <time datetime="{{ postdoc.deadline }}">{{ postdoc.deadline }}</time></p>
+        <a href="{{ postdoc.url }}">{% if lang == 'zh' %}查看往期招聘公告{% else %}View archived call{% endif %}</a>
+        {% endif %}
+      </div>
+      <p>{{ page.postdoc_intro }}</p>
+    </section>
+
+    <section class="opportunity" aria-labelledby="research-assistants">
+      <h2 id="research-assistants">{{ page.assistant_title }}</h2>
+      <p>{{ page.assistant_intro }}</p>
+      <p>{{ page.assistant_materials }}</p>
+    </section>
+
+    <section class="opportunity" aria-labelledby="visitors">
+      <h2 id="visitors">{{ page.visitors_title }}</h2>
+      <p>{{ page.visitors_intro }}</p>
+      <p>{{ page.visitors_materials }}</p>
+    </section>
+  </div>
+
+  <aside class="contact-panel" aria-labelledby="contact">
+    {% if lang == 'zh' %}
+    <h2 id="contact">联系方式</h2>
+    <p><strong>曹趣</strong><br>西湖大学理学院 · 物理系</p>
+    {% else %}
+    <h2 id="contact">Contact</h2>
+    <p><strong>Qu Cao</strong><br>Department of Physics<br>School of Science, Westlake University</p>
+    {% endif %}
+    <a class="contact-email" href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+  </aside>
+</div>

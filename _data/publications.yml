@@ -1,0 +1,172 @@
+# Shared by the arXiv index, News and the journal bibliography.
+# arxiv_date is the v1 submission date. published_on adds a separate journal notice.
+- title: "Multiparticle residues of open-string tachyon amplitudes from DDF sewing"
+  authors: "Dripto Biswas and Qu Cao"
+  arxiv: "2611.16280"
+  arxiv_date: "2026-11-12"
+
+- title: "General Form Factors from String Amplitudes"
+  authors: "Qu Cao and Liang Zhang"
+  arxiv: "2611.02730"
+  arxiv_date: "2026-11-02"
+
+- title: "Analytic Dual Resonance and the String Bootstrap"
+  authors: "Qu Cao"
+  arxiv: "2610.01101"
+  arxiv_date: "2026-10-01"
+
+- title: "The Hydrotope in the Water-Wave Action"
+  authors: "Qu Cao, Song He, Jirong Jing and Qiupeng Li"
+  arxiv: "2608.26881"
+  arxiv_date: "2026-08-27"
+
+- title: "NLSM amplitudes from a quartic two-derivative theory"
+  authors: "Qu Cao, Zhenqi Han and Fan Zhu"
+  arxiv: "2607.27345"
+  arxiv_date: "2026-07-29"
+
+- title: "Uniqueness and Analytic Structures of Bosonic String Effective Amplitudes"
+  authors: "Qu Cao and Fan Zhu"
+  arxiv: "2607.01790"
+  arxiv_date: "2026-07-02"
+
+- title: Loop-Level Double Copy Relations from Forward Limits
+  authors: Q. Cao, S. He, Y. Zhang and F. Zhu
+  year: 2026
+  citation: Sci. China Phys. Mech. Astron. 69, 261011 (2026)
+  journal_url: https://doi.org/10.1007/s11433-025-2947-x
+  arxiv: "2509.25129"
+  arxiv_date: "2025-09-29"
+  published_on: "2026-04-22"
+
+- title: Superstring amplitudes meet surfaceology
+  authors: Q. Cao, J. Dong, S. He and F. Zhu
+  year: 2025
+  citation: SciPost Phys. 19, 114 (2025)
+  journal_url: https://doi.org/10.21468/SciPostPhys.19.4.114
+  arxiv: "2504.21676"
+  arxiv_date: "2025-04-30"
+
+- title: Form Factors from String Amplitudes
+  authors: Q. Cao
+  year: 2025
+  citation: Phys. Rev. Lett. 135, 021603 (2025)
+  journal_url: https://doi.org/10.1103/svb5-mhpc
+  arxiv: "2504.15702"
+  arxiv_date: "2025-04-22"
+  featured: 1
+  summary:
+    en: Constructs a stringy model whose field-theory limit gives tree-level scalar and gluon form factors.
+    zh: 从弦的圆盘振幅构造模型，在场论极限下得到标量和胶子的树级形状因子。
+
+- title: All-loop planar integrands in Yang-Mills theory from recursion
+  authors: Q. Cao and F. Zhu
+  year: 2025
+  citation: Phys. Rev. D 112, 085012 (2025)
+  journal_url: https://doi.org/10.1103/prxt-x26h
+  arxiv: "2503.15860"
+  arxiv_date: "2025-03-20"
+
+- title: One-loop amplitudes in gauge theories
+  authors: Q. Cao, J. Dong, S. He and F. Zhu
+  year: 2025
+  citation: Phys. Rev. D 111, 065015 (2025)
+  journal_url: https://doi.org/10.1103/PhysRevD.111.065015
+  arxiv: "2412.19629"
+  arxiv_date: "2024-12-27"
+
+- title: Surface Kinematics and the Canonical Yang-Mills All-Loop Integrand
+  authors: N. Arkani-Hamed, Q. Cao, J. Dong, C. Figueiredo and S. He
+  year: 2025
+  citation: Phys. Rev. Lett. 134, 171601 (2025)
+  journal_url: https://doi.org/10.1103/PhysRevLett.134.171601
+  arxiv: "2408.11891"
+  arxiv_date: "2024-08-21"
+  featured: 2
+  summary:
+    en: Uses curves on surfaces to define a planar Yang–Mills integrand with consistent cuts and a surface form of gauge invariance.
+    zh: 用曲面上的曲线定义平面 Yang–Mills 被积函数，使它具有相容的切割和曲面上的规范不变性。
+
+- title: Scalar-scaffolded gluons and the combinatorial origins of Yang-Mills theory
+  authors: N. Arkani-Hamed, Q. Cao, J. Dong, C. Figueiredo and S. He
+  year: 2025
+  citation: JHEP 04, 078 (2025)
+  journal_url: https://doi.org/10.1007/JHEP04(2025)078
+  arxiv: "2401.00041"
+  arxiv_date: "2023-12-29"
+
+- title: "Supergluon scattering in AdS: constructibility, spinning amplitudes, and new structures"
+  authors: Q. Cao, S. He, X. Li and Y. Tang
+  year: 2024
+  citation: JHEP 10, 040 (2024)
+  journal_url: https://doi.org/10.1007/JHEP10(2024)040
+  arxiv: "2406.08538"
+  arxiv_date: "2024-06-12"
+
+- title: On universal splittings of tree-level particle and string scattering amplitudes
+  authors: Q. Cao, J. Dong, S. He, C. Shi and F. Zhu
+  year: 2024
+  citation: JHEP 09, 049 (2024)
+  journal_url: https://doi.org/10.1007/JHEP09(2024)049
+  arxiv: "2406.03838"
+  arxiv_date: "2024-06-06"
+
+- title: A universal splitting of tree-level string and particle scattering amplitudes
+  authors: Q. Cao, J. Dong, S. He and C. Shi
+  year: 2024
+  citation: Phys. Lett. B 856, 138934 (2024)
+  journal_url: https://doi.org/10.1016/j.physletb.2024.138934
+  arxiv: "2403.08855"
+  arxiv_date: "2024-03-13"
+
+- title: Nonlinear Sigma model amplitudes to all loop orders are contained in the Tr(Φ3) theory
+  authors: N. Arkani-Hamed, Q. Cao, J. Dong, C. Figueiredo and S. He
+  year: 2024
+  citation: Phys. Rev. D 110, 065018 (2024)
+  journal_url: https://doi.org/10.1103/PhysRevD.110.065018
+  arxiv: "2401.05483"
+  arxiv_date: "2024-01-10"
+
+- title: Hidden zeros for particle/string amplitudes and the unity of colored scalars
+  authors: N. Arkani-Hamed, Q. Cao, J. Dong, C. Figueiredo and S. He
+  year: 2024
+  citation: JHEP 10, 231 (2024)
+  journal_url: https://doi.org/10.1007/JHEP10(2024)231
+  arxiv: "2312.16282"
+  arxiv_date: "2023-12-26"
+
+- title: Constructibility of AdS Supergluon Amplitudes
+  authors: Q. Cao, S. He and Y. Tang
+  year: 2024
+  citation: Phys. Rev. Lett. 133, 021605 (2024)
+  journal_url: https://doi.org/10.1103/PhysRevLett.133.021605
+  arxiv: "2312.15484"
+  arxiv_date: "2023-12-24"
+  featured: 3
+  summary:
+    en: Recursively constructs tree-level scalar supergluon amplitudes in AdS₅ from factorization and flat-space limits.
+    zh: 利用因子化和平直时空极限，递归构造 AdS₅ 中标量超胶子的树级振幅。
+
+- title: "Cutting the traintracks: Cauchy, Schubert and Calabi-Yau"
+  authors: Q. Cao, S. He and Y. Tang
+  year: 2023
+  citation: JHEP 04, 072 (2023)
+  journal_url: https://doi.org/10.1007/JHEP04(2023)072
+  arxiv: "2301.07834"
+  arxiv_date: "2023-01-18"
+
+- title: Covariant color-kinematics duality, Hopf algebras, and permutohedra
+  authors: Q. Cao, J. Dong, S. He and Y.-Q. Zhang
+  year: 2023
+  citation: Phys. Rev. D 107, 026022 (2023)
+  journal_url: https://doi.org/10.1103/PhysRevD.107.026022
+  arxiv: "2211.05404"
+  arxiv_date: "2022-11-10"
+
+- title: The KLT relation from the tree formula and permutohedron
+  authors: Q. Cao and L. Zhang
+  year: 2023
+  citation: Eur. Phys. J. C 83, 78 (2023)
+  journal_url: https://doi.org/10.1140/epjc/s10052-022-11168-1
+  arxiv: "2112.15029"
+  arxiv_date: "2021-12-30"

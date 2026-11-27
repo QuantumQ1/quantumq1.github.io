@@ -3,20 +3,21 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ page.title }} — {{ site.title }}</title>
+    <meta name="description" content="{{ page.description | default: site.description | escape }}">
+    <title>{{ page.title | escape }} — {{ site.title | escape }}</title>
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
-    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    {% if page.layout == 'default' %}
     <script>
       window.MathJax = { tex: { inlineMath: [['$','$'], ['\\(','\\)']] } };
     </script>
-    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    {% endif %}
   </head>
   <body>
+    <a class="skip-link" href="#main-content">{% if page.lang == 'zh' %}跳至正文{% else %}Skip to content{% endif %}</a>
     {% include header.html %}
-    <main class="container">
-      <article>
-        {{ content }}
-      </article>
+    <main id="main-content" class="container{% if page.layout == 'default' %} reading{% endif %}">
+      {{ content }}
     </main>
     {% include footer.html %}
   </body>

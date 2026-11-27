@@ -1,0 +1,95 @@
+- title: Modern Observables in Quantum Field Theory and Gravity
+  start: "2027-05-03"
+  end: "2027-05-07"
+  venue:
+    en: GSSI, L’Aquila, Italy
+    zh: 意大利拉奎拉 · 格兰萨索科学研究院
+  url: https://indico.cern.ch/event/1721290/timetable/?view=standard
+
+- title: Bootstrap 2027
+  start: "2027-06-21"
+  end: "2027-07-02"
+  venue:
+    en: École normale supérieure, Paris, France
+    zh: 法国巴黎 · 巴黎高等师范学院
+  url: https://indico.in2p3.fr/event/41391/
+
+- title: String-Math 2027
+  start: "2027-07-19"
+  end: "2027-07-23"
+  venue:
+    en: Virginia Tech, Blacksburg, USA
+    zh: 美国布莱克斯堡 · 弗吉尼亚理工大学
+  url: https://indico.phys.vt.edu/event/83/
+
+- title: Amplitudes 2027
+  start: "2027-07-26"
+  end: "2027-07-30"
+  venue:
+    en: Munich, Germany
+    zh: 德国慕尼黑
+  url: https://jmhenn.github.io/research.html
+
+- title: Strings 2027
+  start: "2027-09-06"
+  end: "2027-09-10"
+  venue:
+    en: Hamburg, Germany
+    zh: 德国汉堡
+  url: https://www.desy.de/~bargheer/conference-calendar/index.html
+  calendar_only: true
+
+- title: Strings 2026
+  start: "2026-07-06"
+  end: "2026-07-10"
+  url: https://strings2026.simis.cn/
+
+- title: Amplitudes 2026
+  start: "2026-06-29"
+  end: "2026-07-03"
+  url: https://indico.global/event/16407/timetable/?view=standard_inline_minutes
+
+- title: California Amplitudes 2025
+  start: "2025-11-08"
+  end: "2025-11-09"
+  url: https://bhaumik-institute.physics.ucla.edu/conferences-workshops
+
+- title: "Michigan Interdisciplinary Meeting on Amplitudes: Bridges Between Physics and Mathematics"
+  start: "2025-10-24"
+  end: "2025-10-26"
+  url: https://events.umich.edu/event/139780
+
+- title: Amplitudes 2025
+  start: "2025-06-16"
+  end: "2025-06-20"
+  url: https://indico.global/event/13171/
+
+- title: Infrared Surprises of Scattering Amplitudes
+  start: "2025-05-12"
+  end: "2025-05-16"
+  url: https://indico.cern.ch/event/1461182/
+
+- title: Strings 2025
+  start: "2025-01-06"
+  end: "2025-01-10"
+  url: https://nyuad.nyu.edu/en/events/2025/january/strings-2025-abu-dhabi.html
+
+- title: String-Math 2024
+  start: "2024-06-10"
+  end: "2024-06-14"
+  url: https://indico.ictp.it/event/10482
+
+- title: stringtheory.pl 2024
+  start: "2024-06-07"
+  end: "2024-06-08"
+  url: https://stringtheory.pl/stringtheory-pl-2024-2/
+
+- title: Strings 2024
+  start: "2024-06-03"
+  end: "2024-06-07"
+  url: https://indico.cern.ch/event/1284995/
+
+- title: Iberian Strings 2024
+  start: "2024-01-17"
+  end: "2024-01-19"
+  url: https://indico.global/event/9031/

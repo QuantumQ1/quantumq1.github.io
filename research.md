@@ -67,7 +67,7 @@ Even though the study of scattering amplitudes is already well developed, many h
 
 - N. Arkani-Hamed, Q. Cao, J. Dong, C. Figueiredo and S. He, *Hidden
 zeros for particle/string amplitudes and the unity of colored scalars*, JHEP 10, (2024) 231, [arXiv:2312.16282](https://arxiv.org/abs/2312.16282).
--  Q. Cao, J. Dong, S. He, C. Shi and F. Zhu, *A universal splitting of tree-level string and particle scattering amplitudes*, Phys. Lett. B  856, (2024) 138934, [arXiv:2403.08855](https://arxiv.org/abs/2403.08855).
+-  Q. Cao, J. Dong, S. He and C. Shi, *A universal splitting of tree-level string and particle scattering amplitudes*, Phys. Lett. B  856, (2024) 138934, [arXiv:2403.08855](https://arxiv.org/abs/2403.08855).
 - Q. Cao, J. Dong, S. He and F. Zhu, *One-loop amplitudes in gauge theories*, Phys. Rev. D 111, (2025) 065015, [arXiv:2412.19629](https://arxiv.org/abs/2412.19629).
 ---
 
@@ -83,7 +83,7 @@ One of the most remarkable discoveries in the study of scattering amplitudes is 
 
 **Further reading**
 - S. He and O. Schlotterer, *New Relations for Gauge-Theory and Gravity Amplitudes at Loop Level*, Phys. Rev. Lett. 118, 161601 (2017), [arXiv:1612.00417](https://arxiv.org/abs/1612.00417).
-- Q.Cao, S. He, Y. Zhang and F. Zhu, *Loop-Level Double Copy Relations from Forward Limits*, [arXiv:2509.025129](https://arxiv.org/abs/2509.025129).
+- Q.Cao, S. He, Y. Zhang and F. Zhu, *Loop-Level Double Copy Relations from Forward Limits*, [arXiv:2509.25129](https://arxiv.org/abs/2509.25129).
 
 ---
 
@@ -102,7 +102,7 @@ Field-theory amplitudes can be obtained from string amplitudes in the $\alpha'\t
 
 - C.R. Mafra and O. Schlotterer, *Tree-level amplitudes from the pure spinor superstring*, Phys.Rept. 1020 (2023) 1-162, [arXiv:2210.14241](https://arxiv.org/abs/2210.14241).
 - S. Mizera, *Aspects of Scattering Amplitudes and Moduli Space Localization*, Springer Theses, [arXiv:1906.02099](https://arxiv.org/abs/1906.02099).
-- Q. Cao, *Form Factors from String Amplitudes*, Phys.Rev.Lett. 135, (2025) 021603, [arXiv:2504.15602](https://arxiv.org/abs/2504.15602).
+- Q. Cao, *Form Factors from String Amplitudes*, Phys.Rev.Lett. 135, (2025) 021603, [arXiv:2504.15702](https://arxiv.org/abs/2504.15702).
 
 
 ---
@@ -152,6 +152,18 @@ In this setting, our focus shifts to the wavefunction coefficients of the univer
 - J. Mei and Y. Mo, *From on-shell amplitude in AdS to cosmological correlators: gluons and gravitons*,  [arXiv:2410.04875](https://arxiv.org/abs/2410.04875).
 - D. Baumann, C. D. Pueyo, A. Joyce, H. Lee and G. L. Pimentel, *The Cosmological Bootstrap: Spinning Correlators from Symmetries and Factorization*,  SciPost Phys. 11 (2021) 071, [arXiv:2005.04234](https://arxiv.org/abs/2005.04234).
 
+---
+
+## Getting started
+{: #getting-started }
+
+### Why should we study scattering amplitudes?
+1. **Scattering amplitudes are derived objects within the framework of QFT, serving as a bridge between theory and experiment.**
+Experimentally, people care about measurable physical quantities, while theoretically we are used to computing quantities that are accessible to established methods. Scattering amplitudes form this bridge: they can be computed theoretically, and after further processing (such as taking the modulus squared, summing over quantum numbers, integrating over phase space, etc.), they yield theoretical predictions for experimentally observable quantities (such as differential cross sections, decay rates, and so on).
+2. **Scattering amplitudes are the consequence of fundamental principles of quantum field theory (such as unitarity and locality), and studying them helps us explore the core structure of QFT itself.**
+Traditionally, QFT is approached from the Lagrangian, followed by quantization (canonical or path-integral), and then perturbative computation of amplitudes using Feynman diagrams. However, the number of Feynman diagrams grows rapidly with particle multiplicity, making amplitude computations increasingly difficult. This motivates an alternative approach—abandoning lengthy Feynman-diagram calculations and instead using fundamental principles directly to compute amplitudes. This conceptual shift has been one of the major developments in scattering amplitudes in the past two decades.
+3. **Rich and surprising mathematics lies behind scattering amplitudes.**
+It is astonishing that a seemingly small subfield of QFT can connect to a broad range of mathematics—including residue theorems in complex analysis, intersection numbers in topology, Hopf algebras, computational algebraic geometry, positive geometry, and more. Research on amplitudes has stimulated progress in mathematics, while mathematics itself has become deeply rooted in the study of amplitudes.
 
 ---
 

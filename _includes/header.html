@@ -1,31 +1,38 @@
+{% if page.lang == 'zh' %}
+  {% assign prefix = '/cn' %}
+  {% assign brand_title = '量子场与弦论研究组' %}
+  {% assign affiliation = '西湖大学理学院' %}
+  {% assign nav_labels = '主页|研究方向|论文|成员|学术会议|加入我们' | split: '|' %}
+  {% assign nav_name = '主导航' %}
+  {% assign alternate = page.en_url | default: '/' %}
+  {% assign alternate_lang = 'en' %}
+  {% assign alternate_label = 'English' %}
+{% else %}
+  {% assign prefix = '' %}
+  {% assign brand_title = site.title %}
+  {% assign affiliation = 'Westlake University' %}
+  {% assign nav_labels = 'Home|Research|Publications|Members|Conferences|Join us' | split: '|' %}
+  {% assign nav_name = 'Main navigation' %}
+  {% assign alternate = page.zh_url | default: '/cn/' %}
+  {% assign alternate_lang = 'zh' %}
+  {% assign alternate_label = '中文' %}
+{% endif %}
+{% assign nav_paths = '/|/research/|/publications/|/members/|/conferences/|/opportunities/' | split: '|' %}
 <header class="site-header">
   <div class="container header-inner">
-    
-    <!-- Site Title -->
-    <h1 class="lab-name">
-      <a href="{{ '/' | relative_url }}">{{ site.title }}</a>
-    </h1>
-
-    <!-- Navigation -->
-    <nav class="main-nav">
-      {% if page.lang == 'zh' %}
-        <a href="{{ '/cn/' | relative_url }}">主页</a>
-        <a href="{{ '/cn/research/' | relative_url }}">研究方向</a>
-        <a href="{{ '/cn/publications/' | relative_url }}">论文发表</a>
-        <a href="{{ '/cn/members/' | relative_url }}">成员</a>
-        <a href="{{ '/cn/conferences/' | relative_url }}">学术会议</a>
-        <a href="{{ '/cn/opportunities/' | relative_url }}">加入我们</a>
-        <a href="{{ page.en_url | default: '/' | relative_url }}">English</a>
-      {% else %}
-        <a href="{{ '/' | relative_url }}">Home</a>
-        <a href="{{ '/research/' | relative_url }}">Research</a>
-        <a href="{{ '/publications/' | relative_url }}">Publications</a>
-        <a href="{{ '/members/' | relative_url }}">Members</a>
-        <a href="{{ '/conferences/' | relative_url }}">Conferences</a>
-        <a href="{{ '/opportunities/' | relative_url }}">Opportunities</a>
-        <a href="{{ page.zh_url | default: '/cn/' | relative_url }}">中文</a>
-      {% endif %}
+    <a class="brand" href="{{ prefix | append: '/' | relative_url }}">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>
+        <span class="brand-title">{{ brand_title }}</span>
+        <span class="brand-affiliation">{{ affiliation }}</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="{{ nav_name }}">
+      {% for path in nav_paths %}
+        {% assign nav_url = prefix | append: path %}
+        <a href="{{ nav_url | relative_url }}"{% if page.url == nav_url %} aria-current="page"{% endif %}>{{ nav_labels[forloop.index0] }}</a>
+      {% endfor %}
+      <a class="language-link" href="{{ alternate | relative_url }}" lang="{{ alternate_lang }}" hreflang="{{ alternate_lang }}">{{ alternate_label }}</a>
     </nav>
-
   </div>
 </header>

@@ -1,0 +1,77 @@
+---
+layout: default
+---
+{% assign lang = page.lang %}
+{% assign today = site.time | date: '%Y-%m-%d' %}
+{% assign upcoming = site.data.conferences | where_exp: 'event', 'event.end >= today' | sort: 'start' %}
+{% assign past = site.data.conferences | where_exp: 'event', 'event.end < today' | sort: 'start' | reverse %}
+{% assign seminars = site.data.seminars | sort: 'date' | reverse %}
+
+<header class="page-heading event-heading">
+  <h1>{{ page.title | escape }}</h1>
+  <nav class="event-jump-links" aria-label="{% if lang == 'zh' %}本页目录{% else %}On this page{% endif %}">
+    {% if upcoming.size > 0 %}
+    <a href="#upcoming-conferences">{% if lang == 'zh' %}近期会议{% else %}Upcoming conferences{% endif %}</a>
+    {% endif %}
+    <a href="#seminars">{% if lang == 'zh' %}组内 Seminar{% else %}Group seminars{% endif %}</a>
+    <a href="#past-conferences">{% if lang == 'zh' %}往期会议{% else %}Past conferences{% endif %}</a>
+  </nav>
+</header>
+
+{% if upcoming.size > 0 %}
+<section class="event-section" aria-labelledby="upcoming-conferences">
+  <h2 id="upcoming-conferences">{% if lang == 'zh' %}即将举行的会议{% else %}Upcoming conferences{% endif %}</h2>
+  <ul class="conference-list">
+    {% for conference in upcoming %}
+    <li class="conference-row">
+      <div>
+        <h3 lang="en"><a href="{{ conference.url }}">{{ conference.title | escape }}</a></h3>
+        <p class="event-meta">{{ conference.venue[lang] }}{% if conference.calendar_only %} · {% if lang == 'zh' %}公开日历排期，以主办方公告为准{% else %}Calendar listing, subject to organizer confirmation{% endif %}{% endif %}</p>
+      </div>
+      <p class="event-date">
+        {% if lang == 'zh' %}
+        <time datetime="{{ conference.start }}">{{ conference.start | date: '%Y 年 %-m 月 %-d 日' }}</time>–<time datetime="{{ conference.end }}">{{ conference.end | date: '%-m 月 %-d 日' }}</time>
+        {% else %}
+        <time datetime="{{ conference.start }}">{{ conference.start | date: '%-d %b' }}</time>–<time datetime="{{ conference.end }}">{{ conference.end | date: '%-d %b %Y' }}</time>
+        {% endif %}
+      </p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+<section class="event-section" aria-labelledby="seminars">
+  <h2 id="seminars">{% if lang == 'zh' %}组内 Seminar{% else %}Group seminars{% endif %}</h2>
+  <ul class="seminar-grid">
+    {% for seminar in seminars %}
+    {% assign poster_url = '/assets/img/seminars/' | append: seminar.poster | relative_url %}
+    <li class="seminar-card">
+      <a class="seminar-poster" href="{{ poster_url }}" target="_blank" rel="noopener" aria-label="{% if lang == 'zh' %}查看报告海报{% else %}View seminar poster{% endif %} · {{ seminar.title[lang] | strip_html | escape }}">
+        <img src="{{ poster_url }}" alt="" width="400" height="300" loading="lazy">
+      </a>
+      <div class="seminar-details">
+        <p class="event-date"><time datetime="{{ seminar.date }}">{% if lang == 'zh' %}{{ seminar.date | date: '%Y 年 %-m 月 %-d 日' }}{% else %}{{ seminar.date | date: '%-d %b %Y' }}{% endif %}</time> · {{ seminar.time }}</p>
+        <h3>{{ seminar.title[lang] }}</h3>
+        <p class="seminar-speaker">{{ seminar.speaker[lang] }} · {{ seminar.affiliation[lang] }}</p>
+        <p class="event-meta">{% if lang == 'zh' %}西湖大学云谷校区{% else %}Westlake University, Yungu Campus{% endif %} · {{ seminar.room }}</p>
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="event-section" id="past-conferences">
+  <details class="conference-archive">
+    <summary>{% if lang == 'zh' %}往期会议{% else %}Past conferences{% endif %}</summary>
+    <ul class="past-conference-list">
+      {% for conference in past %}
+      <li><time datetime="{{ conference.start }}">{{ conference.start | date: '%Y' }}</time> <a href="{{ conference.url }}" lang="en">{{ conference.title | escape }}</a></li>
+      {% endfor %}
+    </ul>
+  </details>
+  <div class="event-jump-links">
+    <a href="https://www.ias.edu/sns/future-amplitudes-conferences">{% if lang == 'zh' %}Amplitudes 系列会议{% else %}Amplitudes series{% endif %}</a>
+    <a href="https://stringwiki.github.io/conferences/">{% if lang == 'zh' %}弦论会议日历{% else %}String theory conference calendar{% endif %}</a>
+  </div>
+</section>

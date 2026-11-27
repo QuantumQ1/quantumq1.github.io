@@ -1,0 +1,9 @@
+<nav class="year-nav" aria-label="{% if page.lang == 'zh' %}论文目录{% else %}Publications navigation{% endif %}">
+  {% if include.show_recent > 0 %}
+  <a class="publication-nav-section" href="#recent-articles">{% if page.lang == 'zh' %}近期论文{% else %}Recent papers{% endif %}</a>
+  {% endif %}
+  <a class="publication-nav-section" href="#published-articles">{% if page.lang == 'zh' %}已发表论文{% else %}Journal publications{% endif %}</a>
+  {% for year in include.years %}
+  <a href="#year-{{ year.name }}">{{ year.name }}</a>
+  {% endfor %}
+</nav>

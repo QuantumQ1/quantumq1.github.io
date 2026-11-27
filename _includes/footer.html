@@ -1,3 +1,17 @@
-<footer class="site-footer container">
-  <p>© {{ site.time | date: '%Y' }} {{ site.author.name }}. Contact: <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></p>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      {% if page.lang == 'zh' %}
+      <strong>量子场与弦论研究组</strong>
+      <p>西湖大学理学院 · 物理系</p>
+      {% else %}
+      <strong>{{ site.title }}</strong>
+      <p>Department of Physics · School of Science · Westlake University</p>
+      {% endif %}
+    </div>
+    <div>
+      <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+      <p>© {{ site.time | date: '%Y' }} {{ site.author.name }}</p>
+    </div>
+  </div>
 </footer>
