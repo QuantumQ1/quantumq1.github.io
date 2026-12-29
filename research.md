@@ -155,6 +155,33 @@ In this setting, our focus shifts to the wavefunction coefficients of the univer
 
 ---
 
+## 6. Symbol Bootstrap for Scattering Amplitudes
+{: #symbol-bootstrap }
+
+How much of a multiloop amplitude can we determine from its branch points and collinear limits? For contributions expressible in multiple polylogarithms, we can start with the **symbol**. The dilogarithm gives a simple example,
+
+$$\mathcal{S}\big[\operatorname{Li}_2(x)\big]=-(1-x)\otimes x.$$
+
+The two factors are called **letters**, and their order matters. The first entry, $1-x$, identifies the branch point at $x=1$. The last entry, $x$, tells us which logarithmic differential appears in $d\operatorname{Li}_2(x)=-\log(1-x)\,d\log x$. Adding a constant such as $\pi^2$ leaves the symbol unchanged, so recovering the full function requires additional information.
+
+In planar $\mathcal{N}=4$ super Yang–Mills theory, the classic six-point (hexagon) and seven-point (heptagon) bootstraps start with alphabets of 9 and 42 letters, respectively. Given a candidate alphabet, we constrain the coefficients of ordered tensors using integrability, physical branch cuts, Steinmann relations, symmetries and collinear limits. At eight points and beyond, a central challenge is to identify which algebraic roots are needed and where their letters can appear in the symbol.
+
+**Introduction and classic papers**
+
+- **Review** — G. Papathanasiou, *The SAGEX Review on Scattering Amplitudes, Chapter 5: Analytic Bootstraps for Scattering Amplitudes and Beyond*, [arXiv:2203.13016](https://arxiv.org/abs/2203.13016). Start with the worked two-loop six-point example.
+- **Hexagon · Building the symbol** — L. J. Dixon, J. M. Drummond and J. M. Henn, *Bootstrapping the three-loop hexagon*, [arXiv:1108.4461](https://arxiv.org/abs/1108.4461). See how the near-collinear OPE constrains the symbol of the three-loop MHV remainder.
+- **Hexagon · From symbol to function** — L. J. Dixon, J. M. Drummond, M. von Hippel and J. Pennington, *Hexagon functions and the three-loop remainder function*, [arXiv:1308.2276](https://arxiv.org/abs/1308.2276). Kinematic limits fix terms involving zeta values that the symbol misses.
+- **Heptagon · Steinmann relations** — L. J. Dixon, J. Drummond, T. Harrington, A. J. McLeod, G. Papathanasiou and M. Spradlin, *Heptagons from the Steinmann Cluster Bootstrap*, [arXiv:1612.08976](https://arxiv.org/abs/1612.08976). How does the vanishing of double discontinuities in overlapping channels reduce the space of candidate symbols?
+
+**Related work from our group**
+
+- **Higher multiplicity** — [All-Multiplicity Symbol Bootstrap in Planar 𝒩=4 SYM at k+L=3](https://arxiv.org/abs/2612.26731). A selection rule for pairs of Schubert lines predicts the rational alphabet. Within this bootstrap, we determine the two-loop NMHV and three-loop MHV symbols through twelve points.
+- **Beyond NMHV** — [Symbols From Yangian Symmetry Beyond NMHV](https://arxiv.org/abs/2612.26852). We obtain the two-loop eight-point $\mathrm{N}^2\mathrm{MHV}$ superamplitude symbol from the anomalous Ward identity for the Yangian generator $Q^{(1)}$ and reproduce it independently by a symbol bootstrap.
+- **Full color** — [Full-Color Two-Loop Six-Gluon Amplitudes in 𝒩=4 Super Yang-Mills Theory](https://arxiv.org/abs/2612.28027). We combine a Landau analysis of nonplanar topologies with collinear factorization to determine the full-color symbols of the two-loop six-gluon MHV and NMHV hard functions.
+- **Algebraic roots at eight points** — [Symbols of the four-loop MHV and three-loop NMHV octagons](https://arxiv.org/abs/2612.40321). Four square roots appear in the four-loop MHV symbol, while only two appear in the three-loop NMHV symbol. A Wilson loop cut reveals the geometric origin of the two additional roots.
+
+---
+
 ## Getting started
 {: #getting-started }
 

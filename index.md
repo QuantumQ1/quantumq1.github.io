@@ -21,4 +21,7 @@ topics:
   - title: Observables in curved spacetime
     question: How can factorization and flat-space limits constrain holographic observables in AdS?
     paper: "2312.15484"
+  - title: Symbol bootstrap for scattering amplitudes
+    question: How do branch cuts, symmetries and collinear limits constrain multiloop symbols? Which algebraic roots appear at eight points?
+    section: symbol-bootstrap
 ---

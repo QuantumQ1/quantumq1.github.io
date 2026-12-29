@@ -151,6 +151,33 @@ en_url: /research/
 
 ---
 
+## 6. 散射振幅的 Symbol bootstrap
+{: #symbol-bootstrap }
+
+知道振幅在哪些地方有分支点，以及它在共线极限下如何变化，能在多大程度上确定一个多圈振幅？对于能用多重多对数表示的部分，我们可以先研究它的 **symbol**。以二重对数为例，
+
+$$\mathcal{S}\big[\operatorname{Li}_2(x)\big]=-(1-x)\otimes x.$$
+
+这里的两个因子称为 **letters**。第一项 $1-x$ 记录了从 $x=1$ 开始的分支切割，最后一项 $x$ 则对应微分公式 $d\operatorname{Li}_2(x)=-\log(1-x)\,d\log x$ 中的对数微分。两项的顺序有物理意义。给函数加上常数 $\pi^2$，symbol 仍然相同，因此恢复完整函数还需要额外信息。
+
+在平面 $\mathcal{N}=4$ 超对称 Yang–Mills 理论中，经典的六点（hexagon）和七点（heptagon）bootstrap 分别从 9 个和 42 个 letters 出发。我们先选定候选字母表（alphabet），再用可积性、物理分支切割、Steinmann 关系、对称性和共线极限等条件，逐步固定候选 symbol 的系数。到了八点及更高点，如何找到所需的代数根、判断它们能出现在哪些位置，本身就成了研究问题。
+
+**入门与经典工作**
+
+- **综述**　G. Papathanasiou, *The SAGEX Review on Scattering Amplitudes, Chapter 5: Analytic Bootstraps for Scattering Amplitudes and Beyond*, [arXiv:2203.13016](https://arxiv.org/abs/2203.13016)。建议从其中的六点两圈算例入手。
+- **六点 · 构造 symbol**　L. J. Dixon, J. M. Drummond and J. M. Henn, *Bootstrapping the three-loop hexagon*, [arXiv:1108.4461](https://arxiv.org/abs/1108.4461)。考察近共线 OPE 如何约束三圈 MHV 余项的 symbol。
+- **六点 · 从 symbol 到函数**　L. J. Dixon, J. M. Drummond, M. von Hippel and J. Pennington, *Hexagon functions and the three-loop remainder function*, [arXiv:1308.2276](https://arxiv.org/abs/1308.2276)。利用运动学极限固定 symbol 看不到的 ζ 值相关项。
+- **七点 · Steinmann 关系**　L. J. Dixon, J. Drummond, T. Harrington, A. J. McLeod, G. Papathanasiou and M. Spradlin, *Heptagons from the Steinmann Cluster Bootstrap*, [arXiv:1612.08976](https://arxiv.org/abs/1612.08976)。重叠道的双重不连续性为何能大幅缩小候选空间？
+
+**本课题组的相关工作**
+
+- **更多外粒子**　[All-Multiplicity Symbol Bootstrap in Planar 𝒩=4 SYM at k+L=3](https://arxiv.org/abs/2612.26731)。用 Schubert 直线对的选择规则预测有理字母表，在相应的 bootstrap 假设下，将两圈 NMHV 和三圈 MHV 的 symbol 确定到十二点。
+- **超越 NMHV**　[Symbols From Yangian Symmetry Beyond NMHV](https://arxiv.org/abs/2612.26852)。利用 Yangian 生成元 $Q^{(1)}$ 的反常 Ward 恒等式求出两圈八点 $\mathrm{N}^2\mathrm{MHV}$ 超振幅的 symbol，并用独立的 symbol bootstrap 复现。
+- **全色结构**　[Full-Color Two-Loop Six-Gluon Amplitudes in 𝒩=4 Super Yang-Mills Theory](https://arxiv.org/abs/2612.28027)。结合非平面拓扑的 Landau 分析与共线因子化，确定两圈六胶子 MHV 和 NMHV 硬函数的全色 symbol。
+- **八点的代数根**　[Symbols of the four-loop MHV and three-loop NMHV octagons](https://arxiv.org/abs/2612.40321)。四圈 MHV 的 symbol 含有四个平方根，三圈 NMHV 只含其中两个。通过 Wilson loop 图的切割，可以追溯另外两个根的几何来源。
+
+---
+
 ## 入门与阅读
 {: #getting-started }
 

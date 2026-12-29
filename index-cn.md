@@ -21,4 +21,7 @@ topics:
   - title: 弯曲时空中的可观测量
     question: 因子化和平直时空极限，如何约束 AdS 中的全息可观测量？
     paper: "2312.15484"
+  - title: 散射振幅的 Symbol bootstrap
+    question: 如何从分支切割、对称性和共线极限确定多圈振幅的 symbol？八点振幅中会出现哪些代数根？
+    section: symbol-bootstrap
 ---

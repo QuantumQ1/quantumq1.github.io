@@ -69,7 +69,11 @@ layout: default
     <article class="topic">
       <h3>{{ topic.title }}</h3>
       <p>{{ topic.question }}</p>
+      {% if topic.section %}
+      <a href="{{ research_url }}#{{ topic.section }}">{% if lang == 'zh' %}介绍与推荐阅读{% else %}Introduction and reading list{% endif %}</a>
+      {% else %}
       <a href="{{ publications_url }}#arxiv-{{ topic.paper }}">{% if lang == 'zh' %}相关论文{% else %}Related paper{% endif %}</a>
+      {% endif %}
     </article>
     {% endfor %}
   </div>
