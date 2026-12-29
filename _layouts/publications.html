@@ -3,7 +3,7 @@ layout: default
 ---
 {% assign lang = page.lang %}
 {% assign recent = site.data.publications | where_exp: 'paper', 'paper.arxiv_date != nil' | where_exp: 'paper', 'paper.arxiv_date >= site.recent_articles_since' | sort: 'arxiv_date' | reverse %}
-{% assign published = site.data.publications | where_exp: 'paper', 'paper.journal_url != nil' %}
+{% assign published = site.data.publications | where_exp: 'paper', 'paper.citation != nil' %}
 {% assign years = published | group_by: 'year' | sort: 'name' | reverse %}
 
 <header class="page-heading">

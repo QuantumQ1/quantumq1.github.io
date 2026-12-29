@@ -37,7 +37,7 @@ layout: default
     </div>
     <figcaption>
       <span class="figure-caption">{{ page.figure_caption }}</span>
-      <span class="figure-credit"><a href="{{ figure_paper.journal_url }}" title="{{ figure_paper.title | escape }}">N. Arkani-Hamed et al., {{ figure_paper.citation }}</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>
+      <span class="figure-credit"><a href="{{ figure_paper.journal_url }}" title="{{ figure_paper.title | escape }}">N. Arkani-Hamed et al., {{ figure_paper.citation | escape }}</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>
     </figcaption>
   </figure>
 </section>
@@ -50,7 +50,7 @@ layout: default
   <div class="feature-grid">
     {% for paper in featured %}
     <article class="featured-paper">
-      <p class="paper-citation">{{ paper.citation }}</p>
+      <p class="paper-citation">{{ paper.citation | escape }}</p>
       <h3 lang="en"><a href="{{ publications_url }}#arxiv-{{ paper.arxiv }}">{{ paper.title | escape }}</a></h3>
       <p>{{ paper.summary[lang] }}</p>
       {% include paper-links.html paper=paper %}
@@ -103,7 +103,7 @@ layout: default
           <time class="paper-date" datetime="{{ paper.published_on }}">{{ paper.published_on }}</time>
           <div>
             <a href="{{ publications_url }}#arxiv-{{ paper.arxiv }}" lang="en">{{ paper.title | escape }}</a>
-            <p class="paper-citation">{{ paper.citation }}</p>
+            <p class="paper-citation">{{ paper.citation | escape }}</p>
           </div>
         </li>
         {% endfor %}
