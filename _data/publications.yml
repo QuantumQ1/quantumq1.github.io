@@ -1,5 +1,25 @@
 # Shared by the arXiv index, News and the journal bibliography.
 # arxiv_date is the v1 submission date. published_on adds a separate journal notice.
+- title: "Symbols of the four-loop MHV and three-loop NMHV octagons"
+  authors: "Qu Cao, Song He, Xuhang Jiang and Jiahao Liu"
+  arxiv: "2612.40321"
+  arxiv_date: "2026-12-24"
+
+- title: "Full-Color Two-Loop Six-Gluon Amplitudes in 𝒩=4 Super Yang-Mills Theory"
+  authors: "Qu Cao, Qinglin Yang and Liang Zhang"
+  arxiv: "2612.28027"
+  arxiv_date: "2026-12-17"
+
+- title: "Symbols From Yangian Symmetry Beyond NMHV"
+  authors: "Qu Cao, Marcus Spradlin, Yichao Tang, Anastasia Volovich and Liang Zhang"
+  arxiv: "2612.26852"
+  arxiv_date: "2026-12-16"
+
+- title: "All-Multiplicity Symbol Bootstrap in Planar 𝒩=4 SYM at k+L=3"
+  authors: "Qu Cao and Liang Zhang"
+  arxiv: "2612.26731"
+  arxiv_date: "2026-12-16"
+
 - title: "Multiparticle residues of open-string tachyon amplitudes from DDF sewing"
   authors: "Dripto Biswas and Qu Cao"
   arxiv: "2611.16280"
