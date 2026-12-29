@@ -11,7 +11,7 @@ layout: default
 {% assign featured = site.data.publications | where_exp: 'paper', 'paper.featured != nil' | sort: 'featured' %}
 {% assign figure_paper = site.data.publications | where: 'arxiv', '2408.11891' | first %}
 {% assign arxiv_articles = site.data.publications | where_exp: 'paper', 'paper.arxiv_date != nil' | where_exp: 'paper', 'paper.arxiv_date >= site.recent_articles_since' | sort: 'arxiv_date' | reverse %}
-{% assign arxiv_months = arxiv_articles | group_by_exp: 'paper', 'paper.arxiv_date | slice: 0, 7' | slice: 0, 4 %}
+{% assign arxiv_months = arxiv_articles | group_by_exp: 'paper', 'paper.arxiv_date | slice: 0, 7' %}
 {% assign journal_updates = site.data.publications | where_exp: 'paper', 'paper.published_on != nil' | sort: 'published_on' | reverse | slice: 0, 3 %}
 {% assign journal_months = journal_updates | group_by_exp: 'paper', 'paper.published_on | slice: 0, 7' %}
 {% assign journal_month_names = journal_months | map: 'name' %}
